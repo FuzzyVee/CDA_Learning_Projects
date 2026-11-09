@@ -5,6 +5,11 @@
 
 <!-- <span style="background: #eafaf1; color: #27ae60; padding: 1px 6px; border-radius: 4px; font-size: 0.8rem; font-family: monospace; font-weight: bold;">10:42</span> -->
 
+<!-- <span style="text-transform: uppercase; text-align: center; padding: 2px 8px; font-size: 0.75rem; background: #e0e0e0; color: #333; border-radius: 10px; font-weight: bold; white-space: nowrap;">
+      2026-10-29
+    </span>
+     --->
+    
 <!-- This Is the Timespamp for Logs -->
 <!-- 
 <div style="border-left: 3px solid #63d297; padding-left: 14px; margin: 15px 0;">
@@ -72,3 +77,5 @@
 - Aqui me es muy util que me niego a usar Linus(Aunque es superior) y en vez adapto de todo a windows 
 
 </div>
+
+
